@@ -58,10 +58,8 @@ Arabic (Native) · English (Pre-Intermediate)
 
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Photoshop](https://img.shields.io/badge/photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white) ![Illustrator](https://img.shields.io/badge/illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobeillustrator&logoColor=white) ![XD](https://img.shields.io/badge/xd-%23FF61F6.svg?style=for-the-badge&logo=adobexd&logoColor=white) ![InDesign](https://img.shields.io/badge/indesign-%23FF3366.svg?style=for-the-badge&logo=adobeindesign&logoColor=white) ![VS Code](https://img.shields.io/badge/vs%20code-%23007ACC.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-## 📊 GitHub Stats
-![](https://github-readme-stats.shion.dev/api?username=salahhussein74&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=salahhussein74&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=salahhussein74&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## 🐱 Pixel Cat
+<p align="center"><img src="./cat.svg" width="224" alt="Pixel cat"></p>
 
 ---
 [![](https://komarev.com/ghpvc/?username=salahhussein74&icon=0&color=0)](https://visitcount.itsvg.in)
