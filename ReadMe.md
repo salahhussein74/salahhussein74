@@ -14,14 +14,14 @@
 ---
 
 ### 👋 About Me
-- 🔭 Currently working on UI/UX and graphic design for the **Fix it | فِكس إت** mobile app, **قهوتك علينا**, and the **عيادة ابتسامة** desktop website.
+- 🔭 Currently working as a UI/UX Designer at NU IECC and a Graphic Designer at Kafiil on UI/UX and graphic design for the **Fix it | فِكس إت** mobile app, **قهوتك علينا**, and the **عيادة ابتسامة** desktop website.
 - 👯 Open to collaborating on UI/UX interfaces, brand identities, and digital product ideas.
 - 🤝 Looking for practical design feedback and product refinement.
 - 🌱 Learning UI/UX design through the Digital Egypt Pioneers Initiative (DEPI), AI tools, and conversational Italian.
 - 🎓 Business Information Systems graduate (May 2025) from Delta Higher Institute, Mansoura.
 - ⚡ Fun fact: I contributed writing to a collective book (*وهم*) and enjoy mixing classic music with modern beats.
 
-Versatile graphic designer focused on visual composition, element harmony, and attention to detail. I aim to deliver clear, engaging designs that communicate ideas and leave a lasting impression.
+Graphic Designer & UX/UI Designer & AI-Assisted Design. Versatile designer focused on visual composition, element harmony, and attention to detail. I aim to deliver clear, engaging designs that communicate ideas and leave a lasting impression.
 
 ---
 
@@ -53,7 +53,11 @@ Versatile graphic designer focused on visual composition, element harmony, and a
 
 | | Role | Details |
 |:-:|:--|:--|
-| 🏛️ | **Intensive UI/UX & Web Design Internship** · DEPI | Jul 2026 – Present. Designed visual assets and interfaces in Figma, Adobe XD, Photoshop, and Illustrator across 5+ user-centered web and mobile projects. Worked with cross-functional teams to improve interaction design and responsiveness. |
+| 🏢 | **UI/UX Design** · NU IECC | Nov 2026 – Present · Egypt. Running user research, flow mapping, and competitor exploration; building wireframes, interactive prototypes, and UI components on consistent grids; refining designs through feedback loops and AI-assisted workflows. |
+| 🎨 | **Graphic Designer** · Kafiil | Oct 2026 – Present · Zagazig, Egypt. |
+| 🤖 | **UI/UX Design Intern** · FlyRank AI | Jul – Dec 2026 · Remote. Completed 44 practical assignments and 200+ documented hours across AI-assisted product design, UX/UI composition, design systems, interactive prototyping, and developer handoff in Figma and Claude Design. |
+| 🏛️ | **UI & UX Web Designer** · Digital Egypt Pioneers Initiative (DEPI) | Jul – Dec 2026. Designed visual assets and interfaces in Figma, Adobe XD, Photoshop, and Illustrator across 5+ user-centered web and mobile projects. |
+| 🖌️ | **Graphic Designer (Freelance)** · Khamsat | Jul 2025 – Dec 2026 · Zagazig, Egypt. |
 
 ---
 
@@ -63,6 +67,7 @@ Versatile graphic designer focused on visual composition, element harmony, and a
 |:-:|:--|:--|
 | 🎓 | **Delta Higher Institute for Management Information & Accounting** | Business Information Systems · Mansoura · Graduated May 2025 |
 | 📜 | **Fundamentals of Digital Marketing** | Google & Injaz Egypt · 2024 |
+| 📜 | **UX Design Fundamentals** | Certification |
 | 📚 | **Participant in a Collective Book** | Cairo International Book Fair · 2021 |
 
 ---
