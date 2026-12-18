@@ -1,7 +1,7 @@
 # Salah Hussein Ahmed
 
 <p align="center">
-  <a href="https://www.salahhussein74.github.io/Quranak/"><img alt="Typing banner" src="https://readme-typing-svg.demolab.com?font=Cairo&weight=600&size=22&duration=3200&pause=900&color=D4B06A&center=true&vCenter=true&width=640&lines=Graphic+Designer+%26+UI%2FUX+Designer;Clear+visuals+%2B+clean+interfaces;Based+in+Zagazig%2C+Egypt"></a>
+  <a href="https://salahhussein74.github.io/Quranak/"><img alt="Typing banner" src="https://readme-typing-svg.demolab.com?font=Cairo&weight=600&size=22&duration=3200&pause=900&color=D4B06A&center=true&vCenter=true&width=640&lines=Graphic+Designer+%26+UI%2FUX+Designer;Clear+visuals+%2B+clean+interfaces;Based+in+Zagazig%2C+Egypt"></a>
 </p>
 
 <p align="center">
