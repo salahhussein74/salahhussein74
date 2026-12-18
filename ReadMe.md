@@ -1,67 +1,89 @@
-# 💫 Salah Hussein Ahmed
-### Graphic Designer · UI/UX Designer
-📍 Zagazig, Egypt · 🎓 Business Information Systems (BIS), May 2025
+# Salah Hussein Ahmed
 
-## 👋 About Me
-- 🔭 Currently working on UI/UX & graphic design, including the *Fix it | فِكس إت* mobile app, *قهوتك علينا*, and the *عيادة ابتسامة* desktop website UI/UX project
-- 👯 Looking to collaborate on UI/UX interfaces, brand identities, and digital product ideas
-- 🤝 Looking for practical design feedback and product refinement
-- 🌱 Learning UI/UX design (Digital Egypt Pioneers Initiative), AI tools, and conversational Italian
-- 💬 Ask me about UI/UX & graphic design, visual identity, creative writing, photography, or BIS
-- ⚡ Fun fact: I contributed writing to a collective book (*وهم*) and enjoy mixing classic music with modern beats
+<p align="center">
+  <a href="https://www.salahhussein74.github.io/Quranak/"><img alt="Typing banner" src="https://readme-typing-svg.demolab.com?font=Cairo&weight=600&size=22&duration=3200&pause=900&color=D4B06A&center=true&vCenter=true&width=640&lines=Graphic+Designer+%26+UI%2FUX+Designer;Clear+visuals+%2B+clean+interfaces;Based+in+Zagazig%2C+Egypt"></a>
+</p>
 
-## 🎯 Objective
-Versatile graphic designer with a strong background in visual assets, branding, and digital/print media, and a solid foundation in UI/UX design. I focus on visual composition, element harmony, and attention to detail, aiming to deliver clear, engaging designs that communicate ideas and keep brands consistent.
-
-## 💼 Experience
-**Intensive UI/UX & Web Design Internship** · Digital Egypt Pioneers Initiative (DEPI) · *Jul 2026 – Present*
-- Designed visual assets and digital interfaces in Figma, Adobe XD, Photoshop, and Illustrator, delivering 5+ user-centered web and mobile product design projects.
-- Applied user-centered methodologies with cross-functional teams to improve interaction design efficiency and interface responsiveness.
-- Improved technical writing and documentation clarity for project stakeholders.
-
-## 🚀 Projects
-- **🕌 قرآنك (Quran Website)**: a calm Arabic Quran website with reciters, live radio, and daily athkar.
-  🔗 [Live preview](https://salahhussein74.github.io/Quranak/) · 📁 [Source](./quranak/index.html)
-- **🎓 University Workshop Management Platform** (Graduation Project, *Grade A+*) · Lead UI/UX & Graphic Designer · Sep 2024 – May 2025
-  - Wrote system documentation, technical manuals, and requirements; ran full system analysis; designed DFD and ERD workflows; created the UI/UX and visual assets.
-- **☕ Kahwetak Aleyna Coffee Ordering App** (Personal) · UI/UX & Visual Designer · Jul 2026 – Present
-  - Designed user-centric mobile interfaces and brand visuals for coffee ordering; ran user research to improve navigation and the customer journey.
-- **🏥 عيادة ابتسامة (Dental Clinic Platform)** · UI/UX: user research, personas, competitive analysis, journey mapping, and wireframing.
-
-## 🛠️ Skills & Tools
-- **Design:** Graphic Design · Visual Design · Branding & Brand Consistency · Social Media Design · Layout · Typography · UI/UX Design · Design Systems · Accessibility (WCAG)
-- **Software:** Figma · Adobe Photoshop · Adobe Illustrator · Adobe XD · Adobe InDesign · Affinity
-- **AI tools:** used to develop creative ideas and speed up workflow (e.g., Leonardo AI, Suno AI)
-- **Soft skills:** Leadership · Presentation · Critical Thinking · Teamwork · Communication · Problem-Solving · Time Management
-
-## 🎓 Education & Certificates
-- **Delta Higher Institute for Management Information & Accounting**, Mansoura · Business Information Systems · Graduated May 2025
-- Fundamentals of Digital Marketing, Google & Injaz Egypt (2024)
-- Participant in a Collective Book, Cairo International Book Fair (2021)
-
-## 🌍 Languages
-Arabic (Native) · English (Pre-Intermediate)
-
-## 🕌 قرآنك — Preview
-🔗 [Live preview](https://salahhussein74.github.io/Quranak/) · 📁 [Source code](./quranak/index.html)
-
-## 🌐 Socials
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://www.behance.net/Salah_Hussein74) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salahhussein74) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/SalahHussein74) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/salahhussein_74) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://www.pinterest.com/SalahHussein74/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/salah_hussein74) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:salahhussein530@gmail.com)
-
-## 💻 Tech Stack
-
-**🧠 Skills**
-
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![UI/UX](https://img.shields.io/badge/UI%2FUX-design-%23D4B06A.svg?style=for-the-badge&logoColor=white) ![Graphic Design](https://img.shields.io/badge/graphic-design-%231E3A2F.svg?style=for-the-badge&logoColor=white)
-
-**🛠️ Tools**
-
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Photoshop](https://img.shields.io/badge/photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white) ![Illustrator](https://img.shields.io/badge/illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobeillustrator&logoColor=white) ![XD](https://img.shields.io/badge/xd-%23FF61F6.svg?style=for-the-badge&logo=adobexd&logoColor=white) ![InDesign](https://img.shields.io/badge/indesign-%23FF3366.svg?style=for-the-badge&logo=adobeindesign&logoColor=white) ![VS Code](https://img.shields.io/badge/vs%20code-%23007ACC.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-## 🐱 Pixel Cat
-<p align="center"><img src="./cat.svg" width="224" alt="Pixel cat"></p>
+<p align="center">
+  <a href="https://salahhussein74.github.io/Quranak/"><img alt="Quran preview" src="https://img.shields.io/badge/Quran_Preview-1E3A2F?style=for-the-badge&logo=githubpages&logoColor=D4B06A"></a>
+  <a href="https://www.behance.net/Salah_Hussein74"><img alt="Behance" src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/salahhussein74"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:salahhussein530@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=salahhussein74&icon=0&color=0)](https://visitcount.itsvg.in)
+
+### 👋 About Me
+- 🔭 Currently working on UI/UX and graphic design for the **Fix it | فِكس إت** mobile app, **قهوتك علينا**, and the **عيادة ابتسامة** desktop website.
+- 👯 Open to collaborating on UI/UX interfaces, brand identities, and digital product ideas.
+- 🤝 Looking for practical design feedback and product refinement.
+- 🌱 Learning UI/UX design through the Digital Egypt Pioneers Initiative (DEPI), AI tools, and conversational Italian.
+- 🎓 Business Information Systems graduate (May 2025) from Delta Higher Institute, Mansoura.
+- ⚡ Fun fact: I contributed writing to a collective book (*وهم*) and enjoy mixing classic music with modern beats.
+
+Versatile graphic designer focused on visual composition, element harmony, and attention to detail. I aim to deliver clear, engaging designs that communicate ideas and leave a lasting impression.
+
+---
+
+### 💻 Tech Stack
+
+**Design:**<br>
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white) ![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white) ![XD](https://img.shields.io/badge/XD-FF61F6?style=for-the-badge&logo=adobexd&logoColor=white) ![InDesign](https://img.shields.io/badge/InDesign-FF3366?style=for-the-badge&logo=adobeindesign&logoColor=white)
+
+**Frontend:**<br>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+**AI & Workflow:**<br>
+![Leonardo AI](https://img.shields.io/badge/Leonardo_AI-1E3A2F?style=for-the-badge&logoColor=D4B06A) ![Suno AI](https://img.shields.io/badge/Suno_AI-111111?style=for-the-badge&logoColor=white)
+
+---
+
+### 🚀 Projects
+
+| | Project | Description | Links |
+|:-:|:--|:--|:--|
+| 🕌 | **قرآنك (Quran Website)** | Calm Arabic Quran website with reciters, live radio, and daily athkar. | [Live](https://salahhussein74.github.io/Quranak/) · [Code](./quranak/index.html) |
+| 🎓 | **University Workshop Management Platform** | Graduation project (Grade A+). Lead UI/UX & graphic designer: system analysis, DFD and ERD workflows, UI/UX and visual assets. | Sep 2024 – May 2025 |
+| ☕ | **Kahwetak Aleyna** | Coffee ordering mobile app. UI/UX and brand visuals, user research, and navigation improvements. | Jul 2026 – Present |
+| 🏥 | **عيادة ابتسامة (Dental Clinic Platform)** | User research, personas, competitive analysis, journey mapping, and wireframing. | UI/UX |
+
+---
+
+### 🧩 Experience
+
+| | Role | Details |
+|:-:|:--|:--|
+| 🏛️ | **Intensive UI/UX & Web Design Internship** · DEPI | Jul 2026 – Present. Designed visual assets and interfaces in Figma, Adobe XD, Photoshop, and Illustrator across 5+ user-centered web and mobile projects. Worked with cross-functional teams to improve interaction design and responsiveness. |
+
+---
+
+### 🎓 Education & Certificates
+
+| | Item | Details |
+|:-:|:--|:--|
+| 🎓 | **Delta Higher Institute for Management Information & Accounting** | Business Information Systems · Mansoura · Graduated May 2025 |
+| 📜 | **Fundamentals of Digital Marketing** | Google & Injaz Egypt · 2024 |
+| 📚 | **Participant in a Collective Book** | Cairo International Book Fair · 2021 |
+
+---
+
+### 🌍 Languages
+Arabic (Native) · English (Pre-Intermediate)
+
+---
+
+### 🌐 Socials
+[![Behance](https://img.shields.io/badge/Behance-1769ff?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/Salah_Hussein74) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salahhussein74) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/SalahHussein74) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/salahhussein_74) [![Pinterest](https://img.shields.io/badge/Pinterest-E60023?style=flat-square&logo=pinterest&logoColor=white)](https://www.pinterest.com/SalahHussein74/) [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/salah_hussein74)
+
+---
+
+### 📫 Have a design project in mind?
+Reach out at **[salahhussein530@gmail.com](mailto:salahhussein530@gmail.com)**. I'm glad to talk about branding, UI/UX, or social media visuals.
+
+<p align="center"><img src="./cat.svg" width="168" alt="Pixel cat"></p>
+
+<p align="center">
+  <a href="https://visitcount.itsvg.in"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=salahhussein74&icon=0&color=0"></a>
+</p>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
