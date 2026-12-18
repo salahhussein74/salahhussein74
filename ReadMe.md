@@ -1,7 +1,10 @@
+
 # Salah Hussein Ahmed
 
 <p align="center">
-  <a href="https://salahhussein74.github.io/Quranak/"><img alt="Typing banner" src="https://readme-typing-svg.demolab.com?font=Cairo&weight=600&size=22&duration=3200&pause=900&color=D4B06A&center=true&vCenter=true&width=640&lines=Graphic+Designer+%26+UI%2FUX+Designer;Clear+visuals+%2B+clean+interfaces;Based+in+Zagazig%2C+Egypt"></a>
+  <a href="https://salahhussein74.github.io/Quranak/">
+    <img alt="Typing banner" src="https://readme-typing-svg.demolab.com?font=Cairo&weight=600&size=22&duration=3200&pause=900&color=D4B06A&center=true&vCenter=true&width=640&lines=Graphic+Designer+%26+UI%2FUX+Designer;Based+in+Zagazig%2C+Egypt">
+  </a>
 </p>
 
 <p align="center">
@@ -14,6 +17,7 @@
 ---
 
 ### 👋 About Me
+
 - 🔭 Currently working as a UI/UX Designer at NU IECC and a Graphic Designer at Kafiil on UI/UX and graphic design for the **Fix it | فِكس إت** mobile app, **قهوتك علينا**, and the **عيادة ابتسامة** desktop website.
 - 👯 Open to collaborating on UI/UX interfaces, brand identities, and digital product ideas.
 - 🤝 Looking for practical design feedback and product refinement.
@@ -73,22 +77,29 @@ Graphic Designer & UX/UI Designer & AI-Assisted Design. Versatile designer focus
 ---
 
 ### 🌍 Languages
+
 Arabic (Native) · English (Pre-Intermediate)
 
 ---
 
 ### 🌐 Socials
+
 [![Behance](https://img.shields.io/badge/Behance-1769ff?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/Salah_Hussein74) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salahhussein74) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/SalahHussein74) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/salahhussein_74) [![Pinterest](https://img.shields.io/badge/Pinterest-E60023?style=flat-square&logo=pinterest&logoColor=white)](https://www.pinterest.com/SalahHussein74/) [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/salah_hussein74)
 
 ---
 
 ### 📫 Have a design project in mind?
+
 Reach out at **[salahhussein530@gmail.com](mailto:salahhussein530@gmail.com)**. I'm glad to talk about branding, UI/UX, or social media visuals.
 
-<p align="center"><img src="./cat.svg" width="168" alt="Pixel cat"></p>
+<p align="center">
+  <img src="./cat.gif" width="168" alt="Animated Pixel Cat">
+</p>
 
 <p align="center">
-  <a href="https://visitcount.itsvg.in"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=salahhussein74&icon=0&color=0"></a>
+  <a href="https://visitcount.itsvg.in">
+    <img alt="Profile views" src="https://komarev.com/ghpvc/?username=salahhussein74&icon=0&color=0">
+  </a>
 </p>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
