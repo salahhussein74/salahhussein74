@@ -10,6 +10,9 @@ A calm, bilingual-free Arabic Quran website with reciters, radio, and daily athk
 🔗 **Live preview:** [https://salahhussein74.github.io/Quranak/](https://salahhussein74.github.io/Quranak/)<br>
 📁 Source code: [`quranak/index.html`](./quranak/index.html)
 
+# 📄 CV:
+🔗 [Open my animated CV](https://salahhussein74.github.io/salahhussein74/cv/) · source: [`cv/index.html`](./cv/index.html)
+
 # 💻 Tech Stack:
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 # 📊 GitHub Stats:
