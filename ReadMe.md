@@ -5,6 +5,11 @@
 ## 🌐 Socials:
 [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/https://www.behance.net/Salah_Hussein74) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/SalahHussein74) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/salahhussein_74?gwpx=MXBvdGtqbWg1bXNydw==) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/salahhussein74) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/https://www.pinterest.com/SalahHussein74/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/salah_hussein74) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:salahhussein530@gmail.com) 
 
+# 🕌 Preview: قرآنك (Quran Website):
+A calm, bilingual-free Arabic Quran website with reciters, radio, and daily athkar.<br>
+🔗 **Live preview:** [https://salahhussein74.github.io/Quranak/](https://salahhussein74.github.io/Quranak/)<br>
+📁 Source code: [`quranak/index.html`](./quranak/index.html)
+
 # 💻 Tech Stack:
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 # 📊 GitHub Stats:
