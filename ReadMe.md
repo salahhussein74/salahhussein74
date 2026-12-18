@@ -49,9 +49,14 @@ Arabic (Native) · English (Pre-Intermediate)
 [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://www.behance.net/Salah_Hussein74) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salahhussein74) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/SalahHussein74) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/salahhussein_74) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://www.pinterest.com/SalahHussein74/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/salah_hussein74) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:salahhussein530@gmail.com)
 
 ## 💻 Tech Stack
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Photoshop](https://img.shields.io/badge/photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white) ![Illustrator](https://img.shields.io/badge/illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobeillustrator&logoColor=white) ![XD](https://img.shields.io/badge/xd-%23FF61F6.svg?style=for-the-badge&logo=adobexd&logoColor=white)
+**🧠 Skills**
+
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![UI/UX](https://img.shields.io/badge/UI%2FUX-design-%23D4B06A.svg?style=for-the-badge&logoColor=white) ![Graphic Design](https://img.shields.io/badge/graphic-design-%231E3A2F.svg?style=for-the-badge&logoColor=white)
+
+**🛠️ Tools**
+
+![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Photoshop](https://img.shields.io/badge/photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white) ![Illustrator](https://img.shields.io/badge/illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobeillustrator&logoColor=white) ![XD](https://img.shields.io/badge/xd-%23FF61F6.svg?style=for-the-badge&logo=adobexd&logoColor=white) ![InDesign](https://img.shields.io/badge/indesign-%23FF3366.svg?style=for-the-badge&logo=adobeindesign&logoColor=white) ![VS Code](https://img.shields.io/badge/vs%20code-%23007ACC.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ## 📊 GitHub Stats
 ![](https://github-readme-stats.shion.dev/api?username=salahhussein74&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
