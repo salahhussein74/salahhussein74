@@ -1,10 +1,20 @@
 
+<p align="center">
+  <sub>
+    ✦　⋆｡°✩　☾　✧　🪐　✧　☄️　⋆　✦
+  </sub>
+</p>
+
 # Salah Hussein Ahmed
 
 <p align="center">
   <a href="https://salahhussein74.github.io/Quranak/">
     <img alt="Typing banner" src="https://readme-typing-svg.demolab.com?font=Cairo&weight=600&size=22&duration=3200&pause=900&color=D4B06A&center=true&vCenter=true&width=640&lines=Graphic+Designer+%26+UI%2FUX+Designer;Based+in+Zagazig%2C+Egypt">
   </a>
+</p>
+
+<p align="center">
+  <sub>✧　⋆　✦　☾　✦　⋆　✧</sub>
 </p>
 
 <p align="center">
@@ -91,6 +101,10 @@ Arabic (Native) · English (Pre-Intermediate)
 ### 📫 Have a design project in mind?
 
 Reach out at **[salahhussein530@gmail.com](mailto:salahhussein530@gmail.com)**. I'm glad to talk about branding, UI/UX, or social media visuals.
+
+<p align="center">
+  <sub>✦　⋆｡°✩　☾　🪐　✧　☄️　⋆｡°✩　✦</sub>
+</p>
 
 <p align="center">
   <img src="./cat.svg" width="168" alt="Pixel cat">
