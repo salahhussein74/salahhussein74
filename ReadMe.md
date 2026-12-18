@@ -93,7 +93,7 @@ Arabic (Native) · English (Pre-Intermediate)
 Reach out at **[salahhussein530@gmail.com](mailto:salahhussein530@gmail.com)**. I'm glad to talk about branding, UI/UX, or social media visuals.
 
 <p align="center">
-  <img src="./cat.gif" width="168" alt="Animated Pixel Cat">
+  <img src="./cat.svg" width="168" alt="Pixel cat">
 </p>
 
 <p align="center">
