@@ -97,7 +97,7 @@ Arabic (Native) · English (Pre-Intermediate)
 
 ### 📫 Have a design project in mind?
 
-Reach out at **[salahhussein530@gmail.com](mailto:salahhussein530@gmail.com)**. I'm glad to talk about branding, UI/UX, or social media visuals.
+Reach out at **[salahhussein530@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=salahhussein530@gmail.com)**. I'm glad to talk about branding, UI/UX, or social media visuals.
 
 <p align="center">
   <sub>✦　⋆｡°✩　☾　🪐　✧　☄️　⋆｡°✩　✦</sub>
