@@ -21,11 +21,12 @@
 @keyframes wagc{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(14deg)}}
 @keyframes flick{0%{transform:scaleY(1)}100%{transform:scaleY(.6)}}
 @keyframes ping{0%{transform:translate(40px,30px) rotate(90deg)}44%{transform:translate(860px,30px) rotate(90deg)}46%{transform:translate(860px,30px) rotate(-90deg)}94%{transform:translate(40px,30px) rotate(-90deg)}96%{transform:translate(40px,30px) rotate(90deg)}100%{transform:translate(40px,30px) rotate(90deg)}}
-.shoot{animation:shoot 22s linear infinite}
-.shoot2{animation:shoot 26s linear infinite;animation-delay:6s}
-.shoot3{animation:shoot 30s linear infinite;animation-delay:12s}
-.shoot4{animation:shoot 24s linear infinite;animation-delay:9s}
+.shoot{animation:shoot 22s linear infinite;animation-fill-mode:both}
+.shoot2{animation:shoot 26s linear infinite;animation-delay:6s;animation-fill-mode:both}
+.shoot3{animation:shoot 30s linear infinite;animation-delay:12s;animation-fill-mode:both}
+.shoot4{animation:shoot 24s linear infinite;animation-delay:9s;animation-fill-mode:both}
 @keyframes shoot{0%{transform:translate(0,0);opacity:0}10%{opacity:.9}45%{transform:translate(240px,110px);opacity:0}100%{transform:translate(240px,110px);opacity:0}}
+line[class^="shoot"]{opacity:0}
 </style>
 <defs>
 <radialGradient id="pl" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#F3D9A0"/><stop offset="1" stop-color="#B4733A"/></radialGradient>
