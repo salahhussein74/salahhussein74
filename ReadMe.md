@@ -18,7 +18,7 @@
 <p align="center">
   <a href="https://www.behance.net/Salah_Hussein74"><img alt="Behance" src="https://img.shields.io/badge/Behance-1769FF?style=flat&logo=behance&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/salahhussein74"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:salahhussein530@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=salahhussein530@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"></a>
 </p>
 
 ---
