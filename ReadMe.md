@@ -44,8 +44,11 @@ Graphic Designer & UX/UI Designer & AI-Assisted Design. Versatile designer focus
 **Frontend:**<br>
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
+**AI Assistants:**<br>
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat&logo=openai&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat&logo=googlegemini&logoColor=white)
+
 **AI & Workflow:**<br>
-![Leonardo AI](https://img.shields.io/badge/Leonardo_AI-1E3A2F?style=flat&logoColor=D4B06A) ![Suno AI](https://img.shields.io/badge/Suno_AI-111111?style=flat&logoColor=white)
+![Leonardo AI](https://img.shields.io/badge/Leonardo_AI-1E3A2F?style=flat&logoColor=D4B06A) ![Suno AI](https://img.shields.io/badge/Suno_AI-111111?style=flat&logoColor=white) ![Google Flow](https://img.shields.io/badge/Google_Flow-0B0B0F?style=flat&logo=google&logoColor=white)
 
 ---
 
