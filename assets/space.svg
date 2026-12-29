@@ -11,10 +11,10 @@
 .tailc{animation:wagc 2.4s ease-in-out infinite;transform-origin:326px 100px}
 .rocket{animation:ping 18s linear infinite;opacity:.95}
 .flame{animation:flick .18s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 0%}
-.shoot{animation:shoot 7s linear infinite}
-.shoot2{animation:shoot 9s linear infinite;animation-delay:3s}
-.shoot3{animation:shoot 11s linear infinite;animation-delay:6s}
-.shoot4{animation:shoot 8s linear infinite;animation-delay:1.5s}
+.shoot{animation:shoot 22s linear infinite}
+.shoot2{animation:shoot 26s linear infinite;animation-delay:6s}
+.shoot3{animation:shoot 30s linear infinite;animation-delay:12s}
+.shoot4{animation:shoot 24s linear infinite;animation-delay:9s}
 @keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
 @keyframes drift{0%{transform:translateX(-10px)}100%{transform:translateX(10px)}}
 @keyframes nebdrift{0%{transform:translateX(-22px)}100%{transform:translateX(22px)}}
@@ -25,7 +25,7 @@
 @keyframes wagc{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(14deg)}}
 @keyframes flick{0%{transform:scaleY(1)}100%{transform:scaleY(.6)}}
 @keyframes ping{0%{transform:translate(40px,30px) rotate(90deg)}44%{transform:translate(860px,30px) rotate(90deg)}46%{transform:translate(860px,30px) rotate(-90deg)}94%{transform:translate(40px,30px) rotate(-90deg)}96%{transform:translate(40px,30px) rotate(90deg)}100%{transform:translate(40px,30px) rotate(90deg)}}
-@keyframes shoot{0%{transform:translate(0,0);opacity:0}5%{opacity:1}20%{transform:translate(240px,110px);opacity:0}100%{transform:translate(240px,110px);opacity:0}}
+@keyframes shoot{0%{transform:translate(0,0);opacity:0}10%{opacity:.9}45%{transform:translate(240px,110px);opacity:0}100%{transform:translate(240px,110px);opacity:0}}
 </style>
 <defs>
 <radialGradient id="pl" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#F3D9A0"/><stop offset="1" stop-color="#B4733A"/></radialGradient>
@@ -42,13 +42,10 @@
 <filter id="blurSm" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.2"/></filter>
 </defs>
 <ellipse class="neb" cx="170" cy="70" rx="230" ry="80" fill="#5B2FA0" opacity=".25" filter="url(#blurBig)"/>
-<ellipse class="neb" cx="640" cy="40" rx="200" ry="55" fill="#14707E" opacity=".2" filter="url(#blurBig)"/>
-<ellipse class="neb" cx="500" cy="140" rx="170" ry="38" fill="#B0306E" opacity=".12" filter="url(#blurBig)"/>
 <g class="mw">
 <g transform="rotate(-28 200 80)">
 <ellipse cx="200" cy="80" rx="390" ry="58" fill="#8C7BD6" opacity=".22" filter="url(#blurBig)"/>
 <ellipse cx="200" cy="80" rx="330" ry="28" fill="#DCD2FF" opacity=".3" filter="url(#blurMid)"/>
-<ellipse cx="200" cy="80" rx="330" ry="26" fill="#F5F0FF" opacity=".12" filter="url(#blurSm)"/>
 <ellipse cx="215" cy="86" rx="300" ry="6" fill="#030408" opacity=".6" filter="url(#blurMid)"/>
 </g>
 <g class="field"><circle cx="214.8" cy="79.9" r="0.9" fill="#FFFFFF" class="tw" style="animation-duration:3.5s;animation-delay:2.47s"/>
