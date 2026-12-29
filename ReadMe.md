@@ -8,6 +8,10 @@
 # Salah Hussein Ahmed
 
 <p align="center">
+  <img alt="Space scene" src="./assets/space.svg" width="900">
+</p>
+
+<p align="center">
   <a href="https://salahhussein74.github.io/Quranak/">
     <img alt="Typing banner" src="https://readme-typing-svg.demolab.com?font=Cairo&weight=600&size=22&duration=3200&pause=900&color=D4B06A&center=true&vCenter=true&width=640&lines=Graphic+Designer+%26+UI%2FUX+Designer;Based+in+Zagazig%2C+Egypt">
   </a>
