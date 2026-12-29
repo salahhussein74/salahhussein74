@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img alt="Space scene" src="./assets/space-saturn.svg" width="900">
+  <img alt="Space scene" src="./assets/space-scene.svg" width="900">
 </p>
 
 # Salah Hussein Ahmed
