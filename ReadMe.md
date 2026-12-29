@@ -106,7 +106,7 @@ Reach out at **[salahhussein530@gmail.com](mailto:salahhussein530@gmail.com)**. 
 </p>
 
 <p align="center">
-  <img src="./cat.svg" width="168" alt="Pixel cat">
+  <img src="./assets/cat.svg" width="168" alt="Pixel cat">
 </p>
 
 <p align="center">
