@@ -10,6 +10,10 @@
 @keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
 .tailc{animation:wagc 2.4s ease-in-out infinite;transform-origin:326px 100px}
 @keyframes wagc{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(14deg)}}
+@keyframes fly{0%{transform:translate(-90px,170px)}100%{transform:translate(920px,-50px)}}
+.rocket{animation:fly 32s linear infinite;opacity:.8}
+.flame{animation:flick .25s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 0%}
+@keyframes flick{0%{transform:scaleY(1)}100%{transform:scaleY(.6)}}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 @keyframes shoot{0%{transform:translate(0,0);opacity:0}5%{opacity:1}20%{transform:translate(240px,110px);opacity:0}100%{transform:translate(240px,110px);opacity:0}}
 </style>
@@ -18,7 +22,7 @@
 <radialGradient id="sat" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#C9B6FF"/><stop offset="1" stop-color="#5B3FA0"/></radialGradient>
 <radialGradient id="earth" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#8FD3FF"/><stop offset="1" stop-color="#1769B8"/></radialGradient>
 <linearGradient id="tail" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
-</defs>
+<radialGradient id="sat2" cx="38%" cy="35%" r="72%"><stop offset="0" stop-color="#FCEBC4"/><stop offset=".55" stop-color="#D9B57A"/><stop offset="1" stop-color="#8E6A3E"/></radialGradient><linearGradient id="ring" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9D6A6" stop-opacity=".9"/><stop offset=".5" stop-color="#B99A62" stop-opacity=".7"/><stop offset="1" stop-color="#E9D6A6" stop-opacity=".9"/></linearGradient><radialGradient id="moon" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#F4F4F0"/><stop offset="1" stop-color="#9A9A96"/></radialGradient><linearGradient id="flameg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3B0"/><stop offset=".5" stop-color="#FF9A3C"/><stop offset="1" stop-color="#FF4D1A" stop-opacity="0"/></linearGradient></defs>
 <circle cx="770" cy="82" r="0.6" fill="#FFFFFF" class="tw" style="animation-duration:2.09s;animation-delay:1.24s"/>
 <circle cx="784" cy="145" r="1" fill="#FFFFFF" class="tw" style="animation-duration:2.86s;animation-delay:1.83s"/>
 <circle cx="827" cy="72" r="1" fill="#FFFFFF" class="tw" style="animation-duration:3.01s;animation-delay:0.01s"/>
@@ -89,8 +93,10 @@
 <circle cx="385" cy="21" r="1.2" fill="#FFFFFF" class="tw" style="animation-duration:2.02s;animation-delay:3.97s"/>
 <circle cx="595" cy="109" r="0.8" fill="#FFFFFF" class="tw" style="animation-duration:3.77s;animation-delay:0.48s"/>
 <circle cx="669" cy="82" r="1" fill="#FFFFFF" class="tw" style="animation-duration:2.51s;animation-delay:3.1s"/>
+<g><circle cx="250" cy="34" r="14" fill="url(#moon)"/><circle cx="245" cy="30" r="3" fill="#8A8A86" opacity=".5"/><circle cx="254" cy="39" r="2.2" fill="#8A8A86" opacity=".45"/><circle cx="250" cy="42" r="1.5" fill="#8A8A86" opacity=".4"/></g>
+<g class="rocket"><g transform="rotate(45)"><path class="flame" d="M-5 12 Q0 40 5 12 Z" fill="url(#flameg)"/><path d="M0 -28 Q9 -16 9 8 L-9 8 Q-9 -16 0 -28 Z" fill="#EDEDED"/><circle cx="0" cy="-6" r="4" fill="#3FA7D6"/><path d="M-9 2 L-16 14 L-9 12 Z" fill="#D4B06A"/><path d="M9 2 L16 14 L9 12 Z" fill="#D4B06A"/></g></g>
 <g class="bob"><circle cx="120" cy="80" r="26" fill="url(#pl)"/><ellipse cx="120" cy="80" rx="40" ry="8" fill="none" stroke="#D4B06A" stroke-width="2" transform="rotate(-15 120 80)" opacity=".8"/></g>
-<g class="float"><circle cx="780" cy="72" r="17" fill="url(#sat)"/><ellipse cx="780" cy="72" rx="32" ry="6" fill="none" stroke="#C9B6FF" stroke-width="2" transform="rotate(-12 780 72)" opacity=".85"/></g>
+<g class="float"><ellipse cx="780" cy="72" rx="34" ry="9" fill="none" stroke="url(#ring)" stroke-width="4" transform="rotate(-14 780 72)" opacity=".9"/><circle cx="780" cy="72" r="17" fill="url(#sat2)"/><path d="M763 66 Q780 62 797 67" stroke="#A97F4D" stroke-width="1.2" fill="none" opacity=".5"/><path d="M764 74 Q780 79 796 74" stroke="#A97F4D" stroke-width="1" fill="none" opacity=".4"/></g>
 <circle cx="340" cy="128" r="8" fill="url(#earth)" class="bob"/>
 <g class="bob">
 <rect x="540" y="92" width="22" height="26" rx="8" fill="#FFFFFF"/>
