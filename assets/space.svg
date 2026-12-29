@@ -1,18 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" role="img" aria-label="Space adventure scene">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" role="img" aria-label="Space scene">
 <style>
 .tw{animation:tw ease-in-out infinite}
-.bob{animation:bob 4s ease-in-out infinite}
+.bob{animation:bob 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
 .float{animation:bob 5s ease-in-out infinite reverse}
-.tail{animation:wag 2.4s ease-in-out infinite;transform-origin:520px 88px}
-.armF{animation:stroke 1.6s ease-in-out infinite;transform-origin:668px 100px}
-.armB{animation:stroke 1.6s ease-in-out infinite reverse;transform-origin:668px 100px}
-.legs{animation:kick 1.6s ease-in-out infinite;transform-origin:664px 118px}
 .shoot{animation:shoot 7s linear infinite}
 @keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-@keyframes wag{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(14deg)}}
-@keyframes stroke{0%,100%{transform:rotate(-40deg)}50%{transform:rotate(60deg)}}
-@keyframes kick{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(12deg)}}
 @keyframes shoot{0%{transform:translate(0,0);opacity:0}5%{opacity:1}20%{transform:translate(240px,110px);opacity:0}100%{transform:translate(240px,110px);opacity:0}}
 </style>
 <defs>
@@ -92,26 +85,16 @@
 <circle cx="595" cy="109" r="0.8" fill="#FFFFFF" class="tw" style="animation-duration:3.77s;animation-delay:0.48s"/>
 <circle cx="669" cy="82" r="1" fill="#FFFFFF" class="tw" style="animation-duration:2.51s;animation-delay:3.1s"/>
 <g class="bob"><circle cx="120" cy="80" r="26" fill="url(#pl)"/><ellipse cx="120" cy="80" rx="40" ry="8" fill="none" stroke="#D4B06A" stroke-width="2" transform="rotate(-15 120 80)" opacity=".8"/></g>
-<g class="float"><circle cx="800" cy="72" r="17" fill="url(#sat)"/><ellipse cx="800" cy="72" rx="32" ry="6" fill="none" stroke="#C9B6FF" stroke-width="2" transform="rotate(-12 800 72)" opacity=".85"/></g>
-<circle cx="330" cy="130" r="8" fill="url(#earth)" class="float"/>
+<g class="float"><circle cx="780" cy="72" r="17" fill="url(#sat)"/><ellipse cx="780" cy="72" rx="32" ry="6" fill="none" stroke="#C9B6FF" stroke-width="2" transform="rotate(-12 780 72)" opacity=".85"/></g>
+<circle cx="340" cy="128" r="8" fill="url(#earth)" class="bob"/>
 <g class="bob">
-<ellipse cx="420" cy="78" rx="26" ry="16" fill="#F2A65A"/>
-<circle cx="440" cy="62" r="13" fill="#F2A65A"/>
-<polygon points="434,53 436,42 442,51" fill="#F2A65A"/>
-<polygon points="446,51 452,42 453,54" fill="#F2A65A"/>
-<circle cx="436" cy="61" r="1.8" fill="#1E3A2F"/>
-<circle cx="446" cy="61" r="1.8" fill="#1E3A2F"/>
-<path class="tail" d="M396 74 Q374 60 380 44" fill="none" stroke="#F2A65A" stroke-width="5" stroke-linecap="round"/>
+<rect x="540" y="92" width="22" height="26" rx="8" fill="#FFFFFF"/>
+<circle cx="551" cy="80" r="12" fill="#FFFFFF"/>
+<rect x="545" y="76" width="13" height="8" rx="4" fill="#1E3A2F"/>
+<line x1="540" y1="100" x2="526" y2="110" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+<line x1="562" y1="100" x2="576" y2="110" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+<line x1="546" y1="118" x2="542" y2="134" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+<line x1="556" y1="118" x2="560" y2="134" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
 </g>
-<g class="float">
-<path d="M650 110 q-4 -14 10 -16 h34 q10 2 8 14 z" fill="none"/>
-<rect x="648" y="88" width="20" height="26" rx="8" fill="#3FA7D6"/>
-<circle cx="658" cy="78" r="11" fill="#F3D9A0"/>
-<path d="M647 76 q11 -14 22 0 q-3 -5 -11 -5 q-8 0 -11 5z" fill="#2B2B2B"/>
-<rect x="642" y="92" width="14" height="22" rx="6" fill="#1E3A2F" opacity=".9"/>
-<g class="armF"><line x1="668" y1="98" x2="688" y2="90" stroke="#F3D9A0" stroke-width="5" stroke-linecap="round"/></g>
-<g class="armB"><line x1="650" y1="98" x2="630" y2="90" stroke="#F3D9A0" stroke-width="5" stroke-linecap="round"/></g>
-<g class="legs"><line x1="656" y1="114" x2="646" y2="134" stroke="#2B2B2B" stroke-width="5" stroke-linecap="round"/><line x1="662" y1="114" x2="674" y2="132" stroke="#2B2B2B" stroke-width="5" stroke-linecap="round"/></g>
-</g>
-<line class="shoot" x1="560" y1="10" x2="620" y2="36" stroke="url(#tail)" stroke-width="2" stroke-linecap="round"/>
+<line class="shoot" x1="600" y1="10" x2="660" y2="36" stroke="url(#tail)" stroke-width="2" stroke-linecap="round"/>
 </svg>
