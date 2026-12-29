@@ -93,7 +93,7 @@ Arabic (Native) · English (Pre-Intermediate)
 
 ### 🌐 Socials
 
-[![Behance](https://img.shields.io/badge/Behance-1769ff?style=flat&logo=behance&logoColor=white)](https://www.behance.net/Salah_Hussein74) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salahhussein74) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/SalahHussein74) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/salahhussein_74) [![Pinterest](https://img.shields.io/badge/Pinterest-E60023?style=flat&logo=pinterest&logoColor=white)](https://www.pinterest.com/SalahHussein74/) [<img alt="X" src="./x-badge-social.svg" height="20">](https://x.com/salah_hussein74)
+[![Behance](https://img.shields.io/badge/Behance-1769ff?style=flat&logo=behance&logoColor=white)](https://www.behance.net/Salah_Hussein74) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salahhussein74) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/SalahHussein74) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/salahhussein_74) [![Pinterest](https://img.shields.io/badge/Pinterest-E60023?style=flat&logo=pinterest&logoColor=white)](https://www.pinterest.com/SalahHussein74/) [![X](https://img.shields.io/badge/%20%20%20%20%20%20%20%20-%20%20%20%20%20%20%20%20-1D9BF0?style=flat&logo=x&logoColor=white)](https://x.com/salah_hussein74)
 
 ---
 
