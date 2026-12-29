@@ -41,13 +41,13 @@ Graphic Designer & UX/UI Designer & AI-Assisted Design. Versatile designer focus
 ### 💻 Tech Stack
 
 **Design:**<br>
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white) ![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white) ![XD](https://img.shields.io/badge/XD-FF61F6?style=for-the-badge&logo=adobexd&logoColor=white) ![InDesign](https://img.shields.io/badge/InDesign-FF3366?style=for-the-badge&logo=adobeindesign&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white) ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat&logo=adobephotoshop&logoColor=white) ![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat&logo=adobeillustrator&logoColor=white) ![XD](https://img.shields.io/badge/XD-FF61F6?style=flat&logo=adobexd&logoColor=white) ![InDesign](https://img.shields.io/badge/InDesign-FF3366?style=flat&logo=adobeindesign&logoColor=white)
 
 **Frontend:**<br>
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
 **AI & Workflow:**<br>
-![Leonardo AI](https://img.shields.io/badge/Leonardo_AI-1E3A2F?style=for-the-badge&logoColor=D4B06A) ![Suno AI](https://img.shields.io/badge/Suno_AI-111111?style=for-the-badge&logoColor=white)
+![Leonardo AI](https://img.shields.io/badge/Leonardo_AI-1E3A2F?style=flat&logoColor=D4B06A) ![Suno AI](https://img.shields.io/badge/Suno_AI-111111?style=flat&logoColor=white)
 
 ---
 
