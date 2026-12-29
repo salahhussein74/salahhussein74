@@ -1,15 +1,9 @@
 
 <p align="center">
-  <sub>
-    ✦　⋆｡°✩　☾　✧　🪐　✧　☄️　⋆ 🌟 🐈‍⬛
-  </sub>
+  <img alt="Space scene" src="./assets/space.svg" width="900">
 </p>
 
 # Salah Hussein Ahmed
-
-<p align="center">
-  <img alt="Space scene" src="./assets/space.svg" width="900">
-</p>
 
 <p align="center">
   <a href="https://salahhussein74.github.io/Quranak/">
