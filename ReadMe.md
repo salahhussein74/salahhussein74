@@ -18,10 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://salahhussein74.github.io/Quranak/"><img alt="Quran preview" src="https://img.shields.io/badge/Quran_Preview-1E3A2F?style=for-the-badge&logo=githubpages&logoColor=D4B06A"></a>
-  <a href="https://www.behance.net/Salah_Hussein74"><img alt="Behance" src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/salahhussein74"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:salahhussein530@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://www.behance.net/Salah_Hussein74"><img alt="Behance" src="https://img.shields.io/badge/Behance-1769FF?style=flat&logo=behance&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/salahhussein74"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:salahhussein530@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"></a>
 </p>
 
 ---
