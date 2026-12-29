@@ -41,6 +41,7 @@
 <filter id="blurBig" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
 <filter id="blurMid" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
 <filter id="blurSm" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.2"/></filter>
+<filter id="headGlow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <g class="field">
 <circle cx="407.1" cy="89.6" r="1.2" fill="#BFD8FF" class="tw" style="animation-duration:3.17s;animation-delay:2.35s"/>
@@ -134,10 +135,6 @@
 <circle cx="495.1" cy="81.3" r="0.5" fill="#BFD8FF" class="tw" style="animation-duration:3.99s;animation-delay:0.3s"/>
 <circle cx="537.8" cy="121.5" r="0.5" fill="#BFD8FF" class="tw" style="animation-duration:4.31s;animation-delay:0.64s"/>
 </g>
-<g>
-<g class="spin"><ellipse cx="800" cy="84" rx="60" ry="12" fill="url(#disk)" opacity=".95" transform="rotate(-14 800 84)"/></g>
-<circle cx="800" cy="84" r="19" fill="#000000"/>
-<circle cx="800" cy="84" r="21" fill="none" stroke="#FFE2B0" stroke-width="1.5" opacity=".8"/></g>
 <g class="rocket"><g transform="scale(.7)">
 <path class="flame" d="M-5 12 Q0 40 5 12 Z" fill="url(#flameg)"/>
 <path d="M0 -28 Q9 -16 9 8 L-9 8 Q-9 -16 0 -28 Z" fill="#EDEDED"/>
@@ -167,9 +164,9 @@
 <line x1="506" y1="118" x2="502" y2="134" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
 <line x1="516" y1="118" x2="520" y2="134" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
 </g>
-<line class="streak1" x1="920" y1="0" x2="880" y2="24" stroke="url(#tail)" stroke-width="1.8" stroke-linecap="round"/>
-<line class="streak2" x1="930" y1="10" x2="890" y2="34" stroke="url(#tail)" stroke-width="1.8" stroke-linecap="round"/>
-<line class="streak3" x1="910" y1="4" x2="870" y2="20" stroke="url(#tail)" stroke-width="1.8" stroke-linecap="round"/>
-<line class="streak4" x1="940" y1="14" x2="900" y2="38" stroke="url(#tail)" stroke-width="1.8" stroke-linecap="round"/>
-<line class="streak5" x1="925" y1="6" x2="885" y2="26" stroke="url(#tail)" stroke-width="1.8" stroke-linecap="round"/>
+<g class="streak1"><line x1="920" y1="0" x2="880" y2="24" stroke="url(#tail)" stroke-width="3" stroke-linecap="round"/><circle cx="880" cy="24" r="3.2" fill="#FFFFFF" filter="url(#headGlow)"/></g>
+<g class="streak2"><line x1="930" y1="10" x2="890" y2="34" stroke="url(#tail)" stroke-width="3" stroke-linecap="round"/><circle cx="890" cy="34" r="3.2" fill="#FFFFFF" filter="url(#headGlow)"/></g>
+<g class="streak3"><line x1="910" y1="4" x2="870" y2="20" stroke="url(#tail)" stroke-width="3" stroke-linecap="round"/><circle cx="870" cy="20" r="3.2" fill="#FFFFFF" filter="url(#headGlow)"/></g>
+<g class="streak4"><line x1="940" y1="14" x2="900" y2="38" stroke="url(#tail)" stroke-width="3" stroke-linecap="round"/><circle cx="900" cy="38" r="3.2" fill="#FFFFFF" filter="url(#headGlow)"/></g>
+<g class="streak5"><line x1="925" y1="6" x2="885" y2="26" stroke="url(#tail)" stroke-width="3" stroke-linecap="round"/><circle cx="885" cy="26" r="3.2" fill="#FFFFFF" filter="url(#headGlow)"/></g>
 </svg>
